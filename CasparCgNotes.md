@@ -21,3 +21,7 @@ To call a method:
 ```
 CALL 1-10 "startSchedule()"
 ```
+
+## Writing templates
+
+  - The engine isn't current, and most CSS3 properties need `-webkit-` prefix.
